@@ -1,0 +1,5 @@
+qc_layer,definition,count,len_km_sum,len_km_mean,len_km_max,notes
+QC_missing_name,Features where name is NULL or empty string,12292,53653.38274387329,4.364902598753115,335.146731194,Extracted from pipelines_tx_clipped
+QC_missing_substance,Features where substance is NULL or empty string,2981,25772.697994623657,8.645655147475228,335.146731194,Extracted from pipelines_tx_clipped
+QC_length_outliers,Top 500 longest features by len_km (descending),500,34609.318878599115,69.21863775719822,370.087472987,Selected 500 longest by len_km
+QC_geometry_check,Check Geometry results (problems found),0,,,,"After adding spatial index, issues table returned empty"

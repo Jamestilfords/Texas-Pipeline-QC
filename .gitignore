@@ -1,0 +1,46 @@
+# ArcGIS Pro junk
+*.lock
+*.sr.lock
+*.esriaddin
+*.gdb-lock
+*.log
+*.tmp
+*.bak
+*.cache
+.vs/
+
+# ArcGIS Pro derived/caches (common names)
+DerivedDataCache/
+Index/
+Cache/
+scratch/
+
+# Geodatabases (often huge)
+*.gdb/
+*.sde/
+
+# Shapefile sidecars / indexes
+*.sbn
+*.sbx
+*.fbn
+*.fbx
+*.ain
+*.aih
+*.ixs
+*.mxs
+*.atx
+
+# Windows junk
+Thumbs.db
+.DS_Store
+
+# Big raw files
+*.pbf
+*.tif
+*.img
+
+# Very large raw extracts
+*.osm.pbf
+
+# Optional: keep only exports + small GPKGs in Git
+# data/processed/
